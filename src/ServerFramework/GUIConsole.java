@@ -128,7 +128,6 @@ public class GUIConsole extends JFrame implements ChatIF {
 
                     if (!message.trim().isEmpty()) {
                         client.handleMessageFromClientUI(message);
-                        display("You: " + message);
                         messageTxF.setText("");
                     }
 
